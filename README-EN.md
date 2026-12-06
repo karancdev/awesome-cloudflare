@@ -191,6 +191,7 @@ Feel free to submit PRs and issues to update the content. If you have any questi
 | [FlareWatch](https://github.com/saminnet/flarewatch) | Uptime monitoring, cron heartbeats and a status page that run free on Cloudflare Workers. Checks websites, APIs, TCP ports, DNS records and domain expiry, and sends alerts to Slack, Discord, Telegram and more. | <https://demo.flarewatch.app/> | Maintaining |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | Animated UptimeRobot status page using a read-only API key and no database. Includes 90-day uptime, response times, incidents, badges and an Atom feed. Runs on Cloudflare Workers, Vercel or Docker. | <https://status.webgooh.tech> | Maintaining |
 | [BugSnap](https://github.com/karancdev/bugsnap) | 18 KB zero-dependency MIT bug report widget self-hostable on Cloudflare Workers + D1. Auto-detects silent UI bugs, masks passwords/emails/card inputs before screenshot capture, and sends AI-ready Markdown to GitHub Issues, Slack, Discord, or webhooks. | <https://getbugsnap.pages.dev/> | Active |
+| [BugSnap](https://github.com/karancdev/bugsnap) | 18 KB MIT bug report widget on Cloudflare Workers + D1 that detects silent UI errors, auto-masks sensitive fields before screenshot capture, and exports AI-ready Markdown. | <https://getbugsnap.pages.dev> | Maintaining |
 
 ## Articles
 

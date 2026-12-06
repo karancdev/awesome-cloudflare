@@ -244,6 +244,7 @@
 | [FlareWatch](https://github.com/saminnet/flarewatch)                            | 免费运行在 Cloudflare Workers 上的网站监控、定时任务心跳和状态页。可检查网站、API、TCP 端口、DNS 记录和域名到期，并向 Slack、Discord、Telegram 等发送告警。                                                                        | <https://demo.flarewatch.app/>                             | 维护中   |
 | [upbeat](https://github.com/Jubstaaa/upbeat) | 面向 UptimeRobot 的动态状态页，使用只读 API Key，无需数据库；提供 90 天可用率、响应时间、事件记录、徽章和 Atom 订阅。支持 Cloudflare Workers、Vercel 与 Docker。 | <https://status.webgooh.tech> | 维护中 |
 | [BugSnap](https://github.com/karancdev/bugsnap) | 基于 Cloudflare Workers + D1 的 18 KB 零依赖 MIT 开源 Bug 反馈组件，自动检测静默报错、截图前自动打码隐私字段，并发送 AI 就绪的 Markdown 报告至 GitHub/Slack/Discord/Webhook。 | <https://getbugsnap.pages.dev/> | 活跃 |
+| [BugSnap](https://github.com/karancdev/bugsnap) | 基于 Cloudflare Workers + D1 的 18 KB MIT 开源错误反馈组件，自动检测静默前端报错与无效点击，截图前自动脱敏敏感字段，并支持一键复制为 AI Markdown。 | <https://getbugsnap.pages.dev> | 维护中 |
 
 ## 开发者工具
 
